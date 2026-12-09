@@ -1,0 +1,152 @@
+id,period_month,year,month_num,month_name,month_label,sheet_month,partner,partner_group,payment_kind,planned_amount,cash,bank_transfer,card,paid_total,balance,status,pay_date,comment,source,dq_flags
+1,2026-02-01,2026,2,Feb,2026-02,2026-02-01,559,Group 1,unspecified,,0.0,0.0,7000000.0,7000000.0,,No plan,,,Февраль!B14,name_normalized;name_was_number;plan_missing
+2,2026-02-01,2026,2,Feb,2026-02,2026-02-01,First,Group 1,unspecified,,2585000.0,0.0,0.0,2585000.0,,No plan,,,Февраль!B12,plan_missing
+3,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Healthy kid,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Февраль!B10,plan_missing
+4,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Keles,Group 1,unspecified,,3200000.0,0.0,0.0,3200000.0,,No plan,,,Февраль!B17,plan_missing
+5,2026-02-01,2026,2,Feb,2026-02,2026-02-01,People & Kids,Group 1,unspecified,,0.0,2240000.0,0.0,2240000.0,,No plan,,,Февраль!B15,plan_missing
+6,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Small steps,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Февраль!B11,plan_missing
+7,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Star Kids,Group 1,unspecified,,0.0,3040000.0,0.0,3040000.0,,No plan,,,Февраль!B16,name_normalized;plan_missing
+8,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Talents Academy,Group 1,unspecified,,0.0,0.0,3000000.0,3000000.0,,No plan,,,Февраль!B13,name_normalized;plan_missing
+9,2026-02-01,2026,2,Feb,2026-02,2026-02-01,CIS,Group 2,unspecified,,0.0,4200000.0,0.0,4200000.0,,No plan,,,Февраль!G13,plan_missing
+10,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Erudit,Group 2,unspecified,,0.0,9165000.0,0.0,9165000.0,,No plan,,,Февраль!G15,plan_missing
+11,2026-02-01,2026,2,Feb,2026-02,2026-02-01,ITA,Group 2,unspecified,,0.0,5040000.0,0.0,5040000.0,,No plan,,,Февраль!G12,plan_missing
+12,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Karakol Ai,Group 2,unspecified,,0.0,11088000.0,0.0,11088000.0,,No plan,,,Февраль!G17,plan_missing
+13,2026-02-01,2026,2,Feb,2026-02,2026-02-01,Karakol Wisdom School,Group 2,unspecified,,0.0,8000000.0,0.0,8000000.0,,No plan,,,Февраль!G16,plan_missing
+14,2026-02-01,2026,2,Feb,2026-02,2026-02-01,TDS,Group 2,unspecified,,0.0,14896000.0,0.0,14896000.0,,No plan,,,Февраль!G14,plan_missing
+15,2026-03-01,2026,3,Mar,2026-03,2026-03-01,559,Group 1,unspecified,,0.0,0.0,7000000.0,7000000.0,,No plan,,,Март!B14,name_normalized;name_was_number;plan_missing
+16,2026-03-01,2026,3,Mar,2026-03,2026-03-01,First,Group 1,unspecified,,2820000.0,0.0,0.0,2820000.0,,No plan,,,Март!B12,plan_missing
+17,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Healthy kid,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Март!B10,plan_missing
+18,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Keles,Group 1,unspecified,,3200000.0,0.0,0.0,3200000.0,,No plan,,,Март!B17,plan_missing
+19,2026-03-01,2026,3,Mar,2026-03,2026-03-01,People & Kids,Group 1,unspecified,,0.0,2240000.0,0.0,2240000.0,,No plan,,,Март!B15,plan_missing
+20,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Small steps,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Март!B11,plan_missing
+21,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Star Kids,Group 1,unspecified,,0.0,2240000.0,0.0,2240000.0,,No plan,,,Март!B16,name_normalized;plan_missing
+22,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Talents Academy,Group 1,unspecified,,0.0,0.0,3000000.0,3000000.0,,No plan,,,Март!B13,name_normalized;plan_missing
+23,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Bek,Group 2,unspecified,,0.0,30000000.0,0.0,30000000.0,,No plan,,,Март!G11,plan_missing
+24,2026-03-01,2026,3,Mar,2026-03,2026-03-01,CIS,Group 2,unspecified,,0.0,2940000.0,0.0,2940000.0,,No plan,,,Март!G13,plan_missing
+25,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Erudit,Group 2,unspecified,,0.0,5875000.0,0.0,5875000.0,,No plan,,,Март!G15,plan_missing
+26,2026-03-01,2026,3,Mar,2026-03,2026-03-01,ITA,Group 2,unspecified,,0.0,4410000.0,0.0,4410000.0,,No plan,,,Март!G12,plan_missing
+27,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Karakol Ai,Group 2,unspecified,,0.0,8000000.0,0.0,8000000.0,,No plan,,,Март!G17,plan_missing
+28,2026-03-01,2026,3,Mar,2026-03,2026-03-01,Karakol Wisdom School,Group 2,unspecified,,0.0,11088000.0,0.0,11088000.0,,No plan,,,Март!G16,plan_missing
+29,2026-03-01,2026,3,Mar,2026-03,2026-03-01,TDS,Group 2,unspecified,,0.0,14896000.0,0.0,14896000.0,,No plan,,,Март!G14,plan_missing
+30,2026-04-01,2026,4,Apr,2026-04,2026-04-01,559,Group 1,unspecified,,0.0,0.0,7000000.0,7000000.0,,No plan,,,Апрель!B14,name_normalized;name_was_number;plan_missing
+31,2026-04-01,2026,4,Apr,2026-04,2026-04-01,First,Group 1,unspecified,,3290000.0,0.0,0.0,3290000.0,,No plan,,,Апрель!B12,plan_missing
+32,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Healthy kid,Group 1,unspecified,,0.0,0.0,2500000.0,2500000.0,,No plan,,,Апрель!B10,plan_missing
+33,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Keles,Group 1,unspecified,,3200000.0,0.0,0.0,3200000.0,,No plan,,,Апрель!B17,plan_missing
+34,2026-04-01,2026,4,Apr,2026-04,2026-04-01,People & Kids,Group 1,unspecified,,0.0,2240000.0,0.0,2240000.0,,No plan,,,Апрель!B15,plan_missing
+35,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Small steps,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Апрель!B11,plan_missing
+36,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Star Kids,Group 1,unspecified,,0.0,3040000.0,0.0,3040000.0,,No plan,,,Апрель!B16,name_normalized;plan_missing
+37,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Talents Academy,Group 1,unspecified,,0.0,0.0,3750000.0,3750000.0,,No plan,,,Апрель!B13,name_normalized;plan_missing
+38,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Bek,Group 2,unspecified,,0.0,30000000.0,0.0,30000000.0,,No plan,,,Апрель!G11,plan_missing
+39,2026-04-01,2026,4,Apr,2026-04,2026-04-01,CIS,Group 2,unspecified,,0.0,2100000.0,0.0,2100000.0,,No plan,,,Апрель!G13,plan_missing
+40,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Erudit,Group 2,unspecified,,0.0,11515000.0,0.0,11515000.0,,No plan,,,Апрель!G15,plan_missing
+41,2026-04-01,2026,4,Apr,2026-04,2026-04-01,ITA,Group 2,unspecified,,0.0,3780000.0,0.0,3780000.0,,No plan,,,Апрель!G12,plan_missing
+42,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Karakol Ai,Group 2,unspecified,,0.0,8000000.0,0.0,8000000.0,,No plan,,,Апрель!G17,plan_missing
+43,2026-04-01,2026,4,Apr,2026-04,2026-04-01,Karakol Wisdom School,Group 2,unspecified,,0.0,11088000.0,0.0,11088000.0,,No plan,,,Апрель!G16,plan_missing
+44,2026-04-01,2026,4,Apr,2026-04,2026-04-01,TDS,Group 2,unspecified,,0.0,14896000.0,0.0,14896000.0,,No plan,,,Апрель!G14,plan_missing
+45,2026-05-01,2026,5,May,2026-05,2026-05-01,559,Group 1,unspecified,,0.0,0.0,7000000.0,7000000.0,,No plan,,,Май!B14,name_normalized;name_was_number;plan_missing
+46,2026-05-01,2026,5,May,2026-05,2026-05-01,First,Group 1,unspecified,,2585000.0,0.0,0.0,2585000.0,,No plan,,,Май!B12,plan_missing
+47,2026-05-01,2026,5,May,2026-05,2026-05-01,Happy Bee,Group 1,unspecified,,0.0,2625000.0,0.0,2625000.0,,No plan,,,Май!B16,plan_missing
+48,2026-05-01,2026,5,May,2026-05,2026-05-01,Healthy kid,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Май!B10,plan_missing
+49,2026-05-01,2026,5,May,2026-05,2026-05-01,Keles,Group 1,unspecified,,3200000.0,0.0,0.0,3200000.0,,No plan,,,Май!B17,plan_missing
+50,2026-05-01,2026,5,May,2026-05,2026-05-01,People & Kids,Group 1,unspecified,,0.0,1680000.0,0.0,1680000.0,,No plan,,,Май!B15,plan_missing
+51,2026-05-01,2026,5,May,2026-05,2026-05-01,Small steps,Group 1,unspecified,,0.0,0.0,2000000.0,2000000.0,,No plan,,,Май!B11,plan_missing
+52,2026-05-01,2026,5,May,2026-05,2026-05-01,Star Kids,Group 1,unspecified,,0.0,3800000.0,0.0,3800000.0,,No plan,,,Май!B18,name_normalized;plan_missing
+53,2026-05-01,2026,5,May,2026-05,2026-05-01,Talents Academy,Group 1,unspecified,,0.0,0.0,3000000.0,3000000.0,,No plan,,,Май!B13,name_normalized;plan_missing
+54,2026-05-01,2026,5,May,2026-05,2026-05-01,Bek,Group 2,unspecified,,0.0,30000000.0,0.0,30000000.0,,No plan,,,Май!G11,plan_missing
+55,2026-05-01,2026,5,May,2026-05,2026-05-01,CIS,Group 2,unspecified,,0.0,2520000.0,0.0,2520000.0,,No plan,,,Май!G13,plan_missing
+56,2026-05-01,2026,5,May,2026-05,2026-05-01,Erudit,Group 2,unspecified,,0.0,8225000.0,0.0,8225000.0,,No plan,,,Май!G15,plan_missing
+57,2026-05-01,2026,5,May,2026-05,2026-05-01,ITA,Group 2,unspecified,,0.0,4410000.0,0.0,4410000.0,,No plan,,,Май!G12,plan_missing
+58,2026-05-01,2026,5,May,2026-05,2026-05-01,Karakol Ai,Group 2,unspecified,,0.0,8000000.0,0.0,8000000.0,,No plan,,,Май!G17,plan_missing
+59,2026-05-01,2026,5,May,2026-05,2026-05-01,Karakol Wisdom School,Group 2,unspecified,,0.0,11088000.0,0.0,11088000.0,,No plan,,,Май!G16,plan_missing
+60,2026-05-01,2026,5,May,2026-05,2026-05-01,TDS,Group 2,unspecified,,0.0,14986000.0,0.0,14986000.0,,No plan,,,Май!G14,plan_missing
+61,2026-06-01,2026,6,Jun,2026-06,2026-06-01,First,Group 1,postpay,4230000.0,0.0,0.0,0.0,0.0,4230000.0,Unpaid,,,Июнь!B12,fact_missing_june
+62,2026-06-01,2026,6,Jun,2026-06,2026-06-01,People & Kids,Group 1,postpay,2240000.0,0.0,0.0,0.0,0.0,2240000.0,Unpaid,,,Июнь!B15,fact_missing_june
+63,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Small steps,Group 1,postpay,2000000.0,0.0,0.0,2000000.0,2000000.0,0.0,Paid in full,2026-09-14,,Июнь!B11,date_in_notes_column
+64,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Star Kids,Group 1,postpay,3040000.0,0.0,0.0,0.0,0.0,3040000.0,Unpaid,,,Июнь!B19,name_normalized;fact_missing_june
+65,2026-06-01,2026,6,Jun,2026-06,2026-06-01,559,Group 1,prepay,7000000.0,0.0,0.0,0.0,0.0,7000000.0,Unpaid,,,Июнь!B14,name_normalized;name_was_number;kind_label_conflict_fixed;fact_missing_june
+66,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Happy Bee,Group 1,prepay,2625000.0,0.0,0.0,0.0,0.0,2625000.0,Unpaid,,,Июнь!B16,fact_missing_june
+67,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Bek,Group 2,unspecified,26000000.0,0.0,0.0,0.0,0.0,26000000.0,Unpaid,,,Июнь!I11,fact_missing_june;group2_amount_assumed_plan
+68,2026-06-01,2026,6,Jun,2026-06,2026-06-01,CIS,Group 2,unspecified,630000.0,0.0,0.0,0.0,0.0,630000.0,Unpaid,,,Июнь!I13,fact_missing_june;group2_amount_assumed_plan
+69,2026-06-01,2026,6,Jun,2026-06,2026-06-01,ITA,Group 2,unspecified,3150000.0,0.0,0.0,0.0,0.0,3150000.0,Unpaid,,,Июнь!I12,fact_missing_june;group2_amount_assumed_plan
+70,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Karakol Ai,Group 2,unspecified,8000000.0,0.0,0.0,0.0,0.0,8000000.0,Unpaid,,,Июнь!I17,fact_missing_june;group2_amount_assumed_plan
+71,2026-06-01,2026,6,Jun,2026-06,2026-06-01,Karakol Wisdom School,Group 2,unspecified,11088000.0,0.0,0.0,0.0,0.0,11088000.0,Unpaid,,,Июнь!I16,fact_missing_june;group2_amount_assumed_plan
+72,2026-07-01,2026,7,Jul,2026-07,2026-07-01,First,Group 1,postpay,3290000.0,3300000.0,0.0,0.0,3300000.0,-10000.0,Overpaid,,,Июль!B12,overpaid
+73,2026-07-01,2026,7,Jul,2026-07,2026-07-01,People & Kids,Group 1,postpay,2800000.0,2240000.0,0.0,0.0,2240000.0,560000.0,Partial,,,Июль!B15,name_normalized
+74,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Small steps,Group 1,postpay,2500000.0,0.0,0.0,2500000.0,2500000.0,0.0,Paid in full,2026-09-14,,Июль!B11,date_in_notes_column
+75,2026-07-01,2026,7,Jul,2026-07,2026-07-01,559,Group 1,prepay,7000000.0,0.0,0.0,7000000.0,7000000.0,0.0,Paid in full,,,Июль!B14,name_normalized;name_was_number
+76,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Baby Dream,Group 1,prepay,1100000.0,1100000.0,0.0,0.0,1100000.0,0.0,Paid in full,,,Июль!B19,
+77,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Bambino,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,,,Июль!B20,
+78,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Happy Bee,Group 1,prepay,2625000.0,0.0,2625000.0,0.0,2625000.0,0.0,Paid in full,,,Июль!B16,name_normalized
+79,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Healthy kid,Group 1,prepay,2500000.0,0.0,0.0,2500000.0,2500000.0,0.0,Paid in full,,,Июль!B10,
+80,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Keles,Group 1,prepay,3600000.0,3600000.0,0.0,0.0,3600000.0,0.0,Paid in full,,,Июль!B17,
+81,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Talents Academy,Group 1,prepay,2240000.0,2240000.0,0.0,0.0,2240000.0,0.0,Paid in full,,,Июль!B13,name_normalized
+82,2026-07-01,2026,7,Jul,2026-07,2026-07-01,Wonderlab,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,,,Июль!B18,
+83,2026-08-01,2026,8,Aug,2026-08,2026-08-01,First,Group 1,postpay,3290000.0,0.0,0.0,3290000.0,3290000.0,0.0,Paid in full,,,Август!B12,
+84,2026-08-01,2026,8,Aug,2026-08,2026-08-01,People & Kids,Group 1,postpay,2240000.0,0.0,2240000.0,0.0,2240000.0,0.0,Paid in full,,,Август!B15,name_normalized
+85,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Small steps,Group 1,postpay,2000000.0,0.0,0.0,2000000.0,2000000.0,0.0,Paid in full,,,Август!B11,
+86,2026-08-01,2026,8,Aug,2026-08,2026-08-01,559,Group 1,prepay,7000000.0,0.0,0.0,7000000.0,7000000.0,0.0,Paid in full,,,Август!B14,name_normalized;name_was_number
+87,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Baby Dream,Group 1,prepay,3300000.0,0.0,3300000.0,0.0,3300000.0,0.0,Paid in full,,,Август!B19,
+88,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Bambino,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,,,Август!B20,
+89,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Happy Bee,Group 1,prepay,2625000.0,0.0,2625000.0,0.0,2625000.0,0.0,Paid in full,,,Август!B16,name_normalized
+90,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Healthy kid,Group 1,prepay,2000000.0,0.0,2000000.0,0.0,2000000.0,0.0,Paid in full,,,Август!B10,
+91,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Keles,Group 1,prepay,3600000.0,3200000.0,0.0,0.0,3200000.0,400000.0,Partial,,,Август!B17,
+92,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Talents Academy,Group 1,prepay,3200000.0,3000000.0,0.0,0.0,3000000.0,200000.0,Partial,,,Август!B13,name_normalized
+93,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Wonderlab,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,,,Август!B18,
+94,2026-08-01,2026,8,Aug,2026-08,2026-08-01,Аист,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,,,Август!B21,
+95,2026-09-01,2026,9,Sep,2026-09,2026-10-01,Eli Kids,Group 1,postpay,5000000.0,0.0,5000000.0,0.0,5000000.0,0.0,Paid in full,,,Октябрь!J17,name_normalized
+96,2026-09-01,2026,9,Sep,2026-09,2026-10-01,First,Group 1,postpay,3290000.0,0.0,0.0,3290000.0,3290000.0,0.0,Paid in full,2026-10-09,,Октябрь!J12,
+97,2026-09-01,2026,9,Sep,2026-09,2026-10-01,Genium,Group 1,postpay,3000000.0,0.0,0.0,0.0,0.0,3000000.0,Unpaid,,Обещает закинуть на карту,Октябрь!J14,date_text_to_comment
+98,2026-09-01,2026,9,Sep,2026-09,2026-10-01,Little Kinderland,Group 1,postpay,4500000.0,0.0,4500000.0,0.0,4500000.0,0.0,Paid in full,2026-10-06,,Октябрь!J13,
+99,2026-09-01,2026,9,Sep,2026-09,2026-10-01,People & Kids,Group 1,postpay,2475000.0,0.0,2475000.0,0.0,2475000.0,0.0,Paid in full,2026-10-05,,Октябрь!J16,name_normalized
+100,2026-09-01,2026,9,Sep,2026-09,2026-10-01,Small steps,Group 1,postpay,2500000.0,0.0,0.0,2500000.0,2500000.0,0.0,Paid in full,,,Октябрь!J11,
+101,2026-09-01,2026,9,Sep,2026-09,2026-10-01,Star Kids,Group 1,postpay,2280000.0,0.0,2280000.0,0.0,2280000.0,0.0,Paid in full,2026-10-20,,Октябрь!J15,
+102,2026-09-01,2026,9,Sep,2026-09,2026-09-01,559,Group 1,prepay,7000000.0,0.0,0.0,7000000.0,7000000.0,0.0,Paid in full,2026-09-16,,Сентябрь!C14,name_normalized;name_was_number
+103,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Baby Dream,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-09-07,,Сентябрь!C17,
+104,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Bambino,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,2026-09-15,,Сентябрь!C18,date_typo_fixed
+105,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Eli Kids,Group 1,prepay,2500000.0,0.0,0.0,2500000.0,2500000.0,0.0,Paid in full,2026-09-13,,Сентябрь!C28,
+106,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Genium,Group 1,prepay,4000000.0,0.0,0.0,0.0,0.0,4000000.0,Unpaid,,,Сентябрь!C23,
+107,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Great Generation,Group 1,prepay,1800000.0,1800000.0,0.0,0.0,1800000.0,0.0,Paid in full,,Sana oraligi: 07.08.2026 - 30.09.2026,Сентябрь!C24,date_range_to_comment
+108,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Happy Bee,Group 1,prepay,2625000.0,0.0,2625000.0,0.0,2625000.0,0.0,Paid in full,2026-09-09,,Сентябрь!C16,name_normalized
+109,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Healthy kid,Group 1,prepay,2000000.0,0.0,0.0,2000000.0,2000000.0,0.0,Paid in full,2026-09-10,,Сентябрь!C10,
+110,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Mini Force,Group 1,prepay,4000000.0,2000000.0,2200000.0,0.0,4200000.0,-200000.0,Overpaid,2026-09-04,,Сентябрь!C21,overpaid
+111,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Sirius Kids,Group 1,prepay,2200000.0,2200000.0,0.0,0.0,2200000.0,0.0,Paid in full,2026-09-17,,Сентябрь!C22,
+112,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Talents Academy,Group 1,prepay,3000000.0,0.0,0.0,3200000.0,3200000.0,-200000.0,Overpaid,2026-09-11,,Сентябрь!C13,date_typo_fixed;name_normalized;overpaid
+113,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Wonderlab,Group 1,prepay,1600000.0,0.0,0.0,1600000.0,1600000.0,0.0,Paid in full,2026-09-08,,Сентябрь!C25,
+114,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Yakubov,Group 1,prepay,2000000.0,0.0,2000000.0,0.0,2000000.0,0.0,Paid in full,2026-09-11,,Сентябрь!C27,date_typo_fixed
+115,2026-09-01,2026,9,Sep,2026-09,2026-09-01,Аист,Group 1,prepay,1650000.0,0.0,1650000.0,0.0,1650000.0,0.0,Paid in full,2026-09-04,,Сентябрь!C19,
+116,2026-10-01,2026,10,Oct,2026-10,2026-11-01,Eli Kids,Group 1,postpay,5000000.0,0.0,2500000.0,0.0,2500000.0,2500000.0,Partial,,,Ноябрь!J15,name_normalized
+117,2026-10-01,2026,10,Oct,2026-10,2026-11-01,First,Group 1,postpay,3290000.0,0.0,3290000.0,0.0,3290000.0,0.0,Paid in full,,,Ноябрь!J12,
+118,2026-10-01,2026,10,Oct,2026-10,2026-11-01,Kiddie,Group 1,postpay,2000000.0,0.0,0.0,1500000.0,1500000.0,500000.0,Partial,2026-11-08,,Ноябрь!J16,
+119,2026-10-01,2026,10,Oct,2026-10,2026-11-01,Little Kinderland,Group 1,postpay,4400000.0,0.0,4400000.0,0.0,4400000.0,0.0,Paid in full,,,Ноябрь!J13,
+120,2026-10-01,2026,10,Oct,2026-10,2026-11-01,Small steps,Group 1,postpay,2000000.0,0.0,1750000.0,0.0,1750000.0,250000.0,Partial,,,Ноябрь!J11,
+121,2026-10-01,2026,10,Oct,2026-10,2026-11-01,Star Kids,Group 1,postpay,3000000.0,0.0,3000000.0,0.0,3000000.0,0.0,Paid in full,2026-11-04,,Ноябрь!J14,
+122,2026-10-01,2026,10,Oct,2026-10,2026-10-01,559,Group 1,prepay,6250000.0,0.0,0.0,6478000.0,6478000.0,-228000.0,Overpaid,,,Октябрь!B13,name_normalized;name_was_number;overpaid
+123,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Baby Dream,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-10-08,,Октябрь!B15,
+124,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Bambino,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,2026-10-09,,Октябрь!B16,
+125,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Central Kids,Group 1,prepay,1650000.0,1650000.0,0.0,0.0,1650000.0,0.0,Paid in full,2026-10-13,,Октябрь!B23,
+126,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Great Generation,Group 1,prepay,2000000.0,2000000.0,0.0,0.0,2000000.0,0.0,Paid in full,2026-10-09,,Октябрь!B20,
+127,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Happy Bee,Group 1,prepay,2625000.0,0.0,2625000.0,0.0,2625000.0,0.0,Paid in full,2026-10-06,,Октябрь!B14,name_normalized
+128,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Healthy kid,Group 1,prepay,2000000.0,0.0,0.0,2000000.0,2000000.0,0.0,Paid in full,2026-10-09,,Октябрь!B11,
+129,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Mini Force,Group 1,prepay,4000000.0,0.0,4200000.0,0.0,4200000.0,-200000.0,Overpaid,2026-10-07,,Октябрь!B18,overpaid
+130,2026-10-01,2026,10,Oct,2026-10,2026-10-01,People & Kids,Group 1,prepay,4400000.0,0.0,1925000.0,0.0,1925000.0,2475000.0,Partial,2026-10-05,,Октябрь!B24,name_normalized
+131,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Sirius Kids,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-10-09,,Октябрь!B19,
+132,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Talents Academy,Group 1,prepay,3000000.0,2800000.0,0.0,0.0,2800000.0,200000.0,Partial,2026-10-14,,Октябрь!B12,name_normalized
+133,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Wonderlab,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-10-05,,Октябрь!B21,
+134,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Yakubov,Group 1,prepay,2000000.0,0.0,2000000.0,0.0,2000000.0,0.0,Paid in full,2026-10-23,,Октябрь!B22,
+135,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Аист,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-10-06,,Октябрь!B17,
+136,2026-10-01,2026,10,Oct,2026-10,2026-10-01,Пучон,Group 1,prepay,2200000.0,0.0,0.0,2200000.0,2200000.0,0.0,Paid in full,2026-10-26,,Октябрь!B25,
+137,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Baby Dream,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-11-04,,Ноябрь!B15,
+138,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Bambino,Group 1,prepay,2200000.0,0.0,0.0,0.0,0.0,2200000.0,Unpaid,,,Ноябрь!B16,
+139,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Central Kids,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,,,Ноябрь!B23,
+140,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Giggle,Group 1,prepay,2000000.0,0.0,0.0,0.0,0.0,2000000.0,Unpaid,,,Ноябрь!B13,
+141,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Great Generation,Group 1,prepay,2000000.0,1000000.0,0.0,0.0,1000000.0,1000000.0,Partial,2026-11-02,,Ноябрь!B20,
+142,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Happy Bee,Group 1,prepay,2625000.0,0.0,2625000.0,0.0,2625000.0,0.0,Paid in full,,,Ноябрь!B14,name_normalized
+143,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Healthy kid,Group 1,prepay,2000000.0,0.0,0.0,2000000.0,2000000.0,0.0,Paid in full,2026-11-07,,Ноябрь!B11,
+144,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Mini Force,Group 1,prepay,4200000.0,0.0,4200000.0,0.0,4200000.0,0.0,Paid in full,2026-11-12,,Ноябрь!B18,
+145,2026-11-01,2026,11,Nov,2026-11,2026-11-01,People & Kids,Group 1,prepay,4400000.0,0.0,2475000.0,0.0,2475000.0,1925000.0,Partial,,,Ноябрь!B24,name_normalized
+146,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Sirius Kids,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-11-10,,Ноябрь!B19,
+147,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Talents Academy,Group 1,prepay,3000000.0,3000000.0,0.0,0.0,3000000.0,0.0,Paid in full,2026-11-10,,Ноябрь!B12,name_normalized
+148,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Wonderlab,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-11-05,,Ноябрь!B21,
+149,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Yakubov,Group 1,prepay,1000000.0,0.0,0.0,0.0,0.0,1000000.0,Unpaid,,,Ноябрь!B22,
+150,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Аист,Group 1,prepay,2200000.0,0.0,2200000.0,0.0,2200000.0,0.0,Paid in full,2026-11-03,,Ноябрь!B17,
+151,2026-11-01,2026,11,Nov,2026-11,2026-11-01,Пучон,Group 1,prepay,2200000.0,0.0,0.0,0.0,0.0,2200000.0,Unpaid,,,Ноябрь!B25,
