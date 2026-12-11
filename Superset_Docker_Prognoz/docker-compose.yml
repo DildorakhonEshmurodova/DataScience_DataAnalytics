@@ -1,0 +1,81 @@
+# Superset + PostgreSQL + avtomatik prognoz servisi.
+# Ishga tushirish:  docker compose up -d --build
+#   metadb    - Superset ning o'z sozlamalari (dashboard, chart, foydalanuvchi)
+#   datadb    - ma'lumot bazasi (partners). initdb/*.sql birinchi ishga tushishda avtomatik yuklanadi
+#   predictor - Python servisi: partner_payments dan o'qiydi, prognoz hisoblab, payment_forecast jadvaliga yozadi,
+#               PREDICT_EVERY_SECONDS soniyada bir marta takrorlaydi
+#   superset  - veb-ilova, http://localhost:8088  (admin / admin)
+name: superset_lab
+
+services:
+  metadb:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: superset
+      POSTGRES_USER: superset
+      POSTGRES_PASSWORD: superset
+    volumes:
+      - metadb_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U superset -d superset"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  datadb:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: partners
+      POSTGRES_USER: partner_user
+      POSTGRES_PASSWORD: partner_pass
+    ports:
+      - "5434:5432"          # kompyuteringizdagi DBeaver/psql uchun: localhost:5434
+    volumes:
+      - datadb_data:/var/lib/postgresql/data
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U partner_user -d partners"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  predictor:
+    build: ./predictor
+    depends_on:
+      datadb:
+        condition: service_healthy
+    environment:
+      DB_HOST: datadb
+      DB_PORT: "5432"
+      DB_NAME: partners
+      DB_USER: partner_user
+      DB_PASSWORD: partner_pass
+      PREDICT_EVERY_SECONDS: ${PREDICT_EVERY_SECONDS:-3600}   # 3600 = har soatda; demo uchun 60
+    restart: unless-stopped
+
+  superset:
+    build: .                     # Dockerfile: apache/superset:4.1.1 + psycopg2 drayveri
+    image: superset-lab:4.1.1
+    depends_on:
+      metadb:
+        condition: service_healthy
+      datadb:
+        condition: service_healthy
+    ports:
+      - "8088:8088"
+    environment:
+      SUPERSET_CONFIG_PATH: /app/pythonpath/superset_config.py
+    volumes:
+      - ./superset_config.py:/app/pythonpath/superset_config.py:ro
+    command:
+      - bash
+      - -c
+      - |
+        superset db upgrade &&
+        (superset fab create-admin --username admin --firstname Admin --lastname User --email admin@example.com --password admin || true) &&
+        superset init &&
+        gunicorn --bind 0.0.0.0:8088 --workers 2 --timeout 120 --limit-request-line 0 --limit-request-field_size 0 "superset.app:create_app()"
+
+volumes:
+  metadb_data:
+  datadb_data:
